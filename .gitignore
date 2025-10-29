@@ -1,0 +1,10 @@
+# Ambiente virtual e cache
+.venv/
+__pycache__/
+
+# Segredos do Streamlit
+.streamlit/
+
+# Ficheiros de dados e resultados de testes
+dados_acumulados.json
+teste_clima.py
